@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Financial Board Prototype</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="app-shell">
+      <section class="phone" id="password-screen">
+        <div class="center-wrap">
+          <button id="password-button" class="pill-button">Password</button>
+          <p class="hint">Tap to unlock prototype</p>
+        </div>
+      </section>
+
+      <section class="phone hidden" id="board-screen">
+        <header class="title-wrap">
+          <h1>Financial Board</h1>
+          <ol class="rules">
+            <li>Earn More, Spend Less</li>
+            <li>Earn Asset &amp; Min</li>
+            <li>Budget, Balance and Flow</li>
+          </ol>
+        </header>
+
+        <article class="card month-card clickable" data-target="months">
+          <div class="card-title">Month 4</div>
+          <div class="metric minus">(Minus) 1,143,850</div>
+          <div class="metric plus">(Plus) 5,143,850</div>
+        </article>
+
+        <article class="card split-card clickable" data-target="plus">
+          <div class="card-title plus">(Plus)</div>
+          <div class="metric">Stock + 5,143,850</div>
+          <div class="metric">MMF + 81,950</div>
+        </article>
+
+        <article class="card split-card clickable" data-target="minus">
+          <div class="card-title minus">(Minus)</div>
+          <div class="metric">Mortgage - 670,000,000</div>
+          <div class="metric">Value V60 - 800,000</div>
+        </article>
+      </section>
+
+      <section class="phone hidden" id="months-screen">
+        <header class="bar">
+          <button class="ghost-button back-button" data-back="board">&larr;</button>
+          <h2>Month 4</h2>
+        </header>
+
+        <div class="month-stack">
+          <article class="card month-item clickable" data-target="detail" data-month="4">
+            <div class="month-title">Month 4</div>
+            <div class="metric total">(Total) 2,543,850</div>
+            <div class="metric minus">(Minus) -2,600,000</div>
+            <div class="metric plus">(Plus) +5,143,850</div>
+          </article>
+
+          <article class="card month-item clickable" data-target="detail" data-month="3">
+            <div class="month-title">Month 3</div>
+            <div class="metric total">(Total) 1,041,300</div>
+            <div class="metric minus">(Minus) -50,000</div>
+            <div class="metric plus">(Plus) +1,091,300</div>
+          </article>
+
+          <article class="card month-item clickable" data-target="detail" data-month="2">
+            <div class="month-title">Month 2</div>
+            <div class="metric total">(Total) 700,000</div>
+            <div class="metric minus">(Minus) -300,000</div>
+            <div class="metric plus">(Plus) +1,000,000</div>
+          </article>
+
+          <article class="card month-item clickable" data-target="detail" data-month="1">
+            <div class="month-title">Month 1</div>
+            <div class="metric total">(Total) 300,000</div>
+            <div class="metric minus">(Minus) -100,000</div>
+            <div class="metric plus">(Plus) +400,000</div>
+          </article>
+        </div>
+      </section>
+
+      <section class="phone hidden" id="detail-screen">
+        <header class="bar">
+          <button class="ghost-button back-button" data-back="months">&larr;</button>
+          <h2 id="detail-title">Month 4</h2>
+        </header>
+
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Date</th>
+                <th>Out</th>
+                <th>In</th>
+                <th>Write</th>
+              </tr>
+            </thead>
+            <tbody id="detail-body"></tbody>
+          </table>
+        </div>
+
+        <button class="pill-button add-button">Add</button>
+      </section>
+
+      <section class="phone hidden" id="plus-screen">
+        <header class="bar">
+          <button class="ghost-button back-button" data-back="board">&larr;</button>
+          <h2>(Plus)</h2>
+        </header>
+        <ol class="rules">
+          <li>Earn More, Spend Less</li>
+          <li>Earn Asset &amp; Min</li>
+          <li>Budget, Balance and Flow</li>
+        </ol>
+
+        <article class="card split-card">
+          <div class="card-title">Stock</div>
+          <div class="metric minus">(Minus) 1,143,850</div>
+          <div class="metric plus">(Plus) 5,143,850</div>
+        </article>
+
+        <article class="card split-card">
+          <div class="card-title">MMF</div>
+          <div class="metric">Stock + 5,143,850</div>
+          <div class="metric">MMF + 81,950</div>
+        </article>
+
+        <article class="card split-card">
+          <div class="card-title minus">(Minus)</div>
+          <div class="metric">Mortgage - 670,000,000</div>
+          <div class="metric">Value V60 - 800,000</div>
+        </article>
+      </section>
+
+      <section class="phone hidden" id="minus-screen">
+        <header class="bar">
+          <button class="ghost-button back-button" data-back="board">&larr;</button>
+          <h2>(Minus)</h2>
+        </header>
+
+        <article class="card split-card">
+          <div class="card-title">Mortgage</div>
+          <div class="metric minus">-670,000,000</div>
+          <div class="metric">Home Loan Balance</div>
+        </article>
+
+        <article class="card split-card">
+          <div class="card-title">Value V60</div>
+          <div class="metric minus">-800,000</div>
+          <div class="metric">Vehicle Depreciation</div>
+        </article>
+      </section>
+    </main>
+
+    <script src="./app.js"></script>
+  </body>
+</html>
